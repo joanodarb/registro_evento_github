@@ -1,0 +1,457 @@
+Listado de rutas de carpetas para el volumen Nuevo vol
+El n£mero de serie del volumen es 48DB-B1BD
+D:.
+|   .htaccess
+|   acceso.php
+|   acceso.txt
+|   acceso_no_permitido.php
+|   carga_masiva.php
+|   credencial.php
+|   editar_persona.php
+|   editar_persona.zip
+|   ejemplo_carga_masiva.csv
+|   eliminar_persona.php
+|   guardar_plantilla.php
+|   imprimir.php
+|   index.php
+|   listado.txt
+|   listado_eliminados.php
+|   login.php
+|   logout.php
+|   panel.php
+|   prueba.php
+|   recuperar.php
+|   recuperar_persona.php
+|   registro.php
+|   registro.txt
+|   registro_exitoso.php
+|   registro_usuario.php
+|   reset_password.php
+|   test.php
+|   test_config.php
+|   test_connection.php
+|   test_credencial.php
+|   test_db.php
+|   test_guardar.php
+|   test_init.php
+|   test_session.php
+|   test_session_in_imprimir.php
+|   verificar_documento.php
+|   
++---admin
+|       acceso_no_permitido.php
+|       actualizar_impreso.php
+|       admin_plantillas.php
+|       api_graficos.php
+|       api_graficos_accesos.php
+|       categoria.php
+|       crear_usuario.php
+|       dise¤ar_plantilla.php
+|       documento.php
+|       editar_categoria.php
+|       editar_documento.php
+|       editar_nivel_acceso.php
+|       editar_usuario.php
+|       eliminar_categoria.php
+|       eliminar_documento.php
+|       eliminar_nivel_acceso.php
+|       eliminar_plantilla.php
+|       eliminar_usuario.php
+|       nivel_acceso.php
+|       reportes.php
+|       reporte_accesos.php
+|       reporte_impresiones.php
+|       reporte_registros.php
+|       server_processing.php
+|       server_processing_accesos.php
+|       usuarios.php
+|       
++---assets
+|   +---css
+|   |       acceso.css
+|   |       csv.css
+|   |       index.css
+|   |       login.css
+|   |       panel.css
+|   |       registro.css
+|   |       style.css
+|   |       
+|   +---images
+|   |       favicon.ico
+|   |       favicon.png
+|   |       logo.png
+|   |       
+|   \---js
+|           main.js
+|           
++---includes
+|       auth.php
+|       config.php
+|       database.php
+|       footer.php
+|       functions.php
+|       header.php
+|       init.php
+|       
++---sessions
+|       .htaccess
+|       
++---uploads
+|   \---Nueva carpeta
+\---vendor
+    \---dompdf
+        \---dompdf
+            |   autoload.inc.php
+            |   composer.json
+            |   CONTRIBUTING.md
+            |   LICENSE.LGPL
+            |   phpcs.xml
+            |   README.md
+            |   SECURITY.md
+            |   VERSION
+            |   
+            +---lib
+            |   |   Cpdf.php
+            |   |   
+            |   +---fonts
+            |   |       Courier-Bold.afm
+            |   |       Courier-BoldOblique.afm
+            |   |       Courier-Oblique.afm
+            |   |       Courier.afm
+            |   |       DejaVuSans-Bold.ttf
+            |   |       DejaVuSans-Bold.ufm
+            |   |       DejaVuSans-BoldOblique.ttf
+            |   |       DejaVuSans-BoldOblique.ufm
+            |   |       DejaVuSans-Oblique.ttf
+            |   |       DejaVuSans-Oblique.ufm
+            |   |       DejaVuSans.ttf
+            |   |       DejaVuSans.ufm
+            |   |       DejaVuSansMono-Bold.ttf
+            |   |       DejaVuSansMono-Bold.ufm
+            |   |       DejaVuSansMono-BoldOblique.ttf
+            |   |       DejaVuSansMono-BoldOblique.ufm
+            |   |       DejaVuSansMono-Oblique.ttf
+            |   |       DejaVuSansMono-Oblique.ufm
+            |   |       DejaVuSansMono.ttf
+            |   |       DejaVuSansMono.ufm
+            |   |       DejaVuSerif-Bold.ttf
+            |   |       DejaVuSerif-Bold.ufm
+            |   |       DejaVuSerif-BoldItalic.ttf
+            |   |       DejaVuSerif-BoldItalic.ufm
+            |   |       DejaVuSerif-Italic.ttf
+            |   |       DejaVuSerif-Italic.ufm
+            |   |       DejaVuSerif.ttf
+            |   |       DejaVuSerif.ufm
+            |   |       dompdf_font_family_cache.dist.php
+            |   |       Helvetica-Bold.afm
+            |   |       Helvetica-BoldOblique.afm
+            |   |       Helvetica-Oblique.afm
+            |   |       Helvetica.afm
+            |   |       mustRead.html
+            |   |       Symbol.afm
+            |   |       Times-Bold.afm
+            |   |       Times-BoldItalic.afm
+            |   |       Times-Italic.afm
+            |   |       Times-Roman.afm
+            |   |       ZapfDingbats.afm
+            |   |       
+            |   +---html5lib
+            |   |       Data.php
+            |   |       InputStream.php
+            |   |       named-character-references.ser
+            |   |       Parser.php
+            |   |       Tokenizer.php
+            |   |       TreeBuilder.php
+            |   |       
+            |   +---php-css-parser
+            |   |   |   CHANGELOG.md
+            |   |   |   composer.json
+            |   |   |   LICENSE
+            |   |   |   README.md
+            |   |   |   
+            |   |   \---src
+            |   |       |   OutputFormat.php
+            |   |       |   OutputFormatter.php
+            |   |       |   Parser.php
+            |   |       |   Renderable.php
+            |   |       |   Settings.php
+            |   |       |   
+            |   |       +---Comment
+            |   |       |       Comment.php
+            |   |       |       Commentable.php
+            |   |       |       
+            |   |       +---CSSList
+            |   |       |       AtRuleBlockList.php
+            |   |       |       CSSBlockList.php
+            |   |       |       CSSList.php
+            |   |       |       Document.php
+            |   |       |       KeyFrame.php
+            |   |       |       
+            |   |       +---Parsing
+            |   |       |       OutputException.php
+            |   |       |       ParserState.php
+            |   |       |       SourceException.php
+            |   |       |       UnexpectedEOFException.php
+            |   |       |       UnexpectedTokenException.php
+            |   |       |       
+            |   |       +---Property
+            |   |       |       AtRule.php
+            |   |       |       Charset.php
+            |   |       |       CSSNamespace.php
+            |   |       |       Import.php
+            |   |       |       KeyframeSelector.php
+            |   |       |       Selector.php
+            |   |       |       
+            |   |       +---Rule
+            |   |       |       Rule.php
+            |   |       |       
+            |   |       +---RuleSet
+            |   |       |       AtRuleSet.php
+            |   |       |       DeclarationBlock.php
+            |   |       |       RuleSet.php
+            |   |       |       
+            |   |       \---Value
+            |   |               CalcFunction.php
+            |   |               CalcRuleValueList.php
+            |   |               Color.php
+            |   |               CSSFunction.php
+            |   |               CSSString.php
+            |   |               LineName.php
+            |   |               PrimitiveValue.php
+            |   |               RuleValueList.php
+            |   |               Size.php
+            |   |               URL.php
+            |   |               Value.php
+            |   |               ValueList.php
+            |   |               
+            |   +---php-font-lib
+            |   |   |   .htaccess
+            |   |   |   bower.json
+            |   |   |   composer.json
+            |   |   |   index.php
+            |   |   |   LICENSE
+            |   |   |   README.md
+            |   |   |   
+            |   |   +---.github
+            |   |   |   \---workflows
+            |   |   |           phpunit.yml
+            |   |   |           
+            |   |   +---maps
+            |   |   |       adobe-standard-encoding.map
+            |   |   |       cp1250.map
+            |   |   |       cp1251.map
+            |   |   |       cp1252.map
+            |   |   |       cp1253.map
+            |   |   |       cp1254.map
+            |   |   |       cp1255.map
+            |   |   |       cp1257.map
+            |   |   |       cp1258.map
+            |   |   |       cp874.map
+            |   |   |       iso-8859-1.map
+            |   |   |       iso-8859-11.map
+            |   |   |       iso-8859-15.map
+            |   |   |       iso-8859-16.map
+            |   |   |       iso-8859-2.map
+            |   |   |       iso-8859-4.map
+            |   |   |       iso-8859-5.map
+            |   |   |       iso-8859-7.map
+            |   |   |       iso-8859-9.map
+            |   |   |       koi8-r.map
+            |   |   |       koi8-u.map
+            |   |   |       
+            |   |   \---src
+            |   |       \---FontLib
+            |   |           |   AdobeFontMetrics.php
+            |   |           |   Autoloader.php
+            |   |           |   BinaryStream.php
+            |   |           |   EncodingMap.php
+            |   |           |   Font.php
+            |   |           |   Header.php
+            |   |           |   
+            |   |           +---EOT
+            |   |           |       File.php
+            |   |           |       Header.php
+            |   |           |       
+            |   |           +---Exception
+            |   |           |       FontNotFoundException.php
+            |   |           |       
+            |   |           +---Glyph
+            |   |           |       Outline.php
+            |   |           |       OutlineComponent.php
+            |   |           |       OutlineComposite.php
+            |   |           |       OutlineSimple.php
+            |   |           |       
+            |   |           +---OpenType
+            |   |           |       File.php
+            |   |           |       TableDirectoryEntry.php
+            |   |           |       
+            |   |           +---Table
+            |   |           |   |   DirectoryEntry.php
+            |   |           |   |   Table.php
+            |   |           |   |   
+            |   |           |   \---Type
+            |   |           |           cmap.php
+            |   |           |           glyf.php
+            |   |           |           head.php
+            |   |           |           hhea.php
+            |   |           |           hmtx.php
+            |   |           |           kern.php
+            |   |           |           loca.php
+            |   |           |           maxp.php
+            |   |           |           name.php
+            |   |           |           nameRecord.php
+            |   |           |           os2.php
+            |   |           |           post.php
+            |   |           |           
+            |   |           +---TrueType
+            |   |           |       Collection.php
+            |   |           |       File.php
+            |   |           |       Header.php
+            |   |           |       TableDirectoryEntry.php
+            |   |           |       
+            |   |           \---WOFF
+            |   |                   File.php
+            |   |                   Header.php
+            |   |                   TableDirectoryEntry.php
+            |   |                   
+            |   +---php-svg-lib
+            |   |   |   composer.json
+            |   |   |   COPYING
+            |   |   |   COPYING.GPL
+            |   |   |   README.md
+            |   |   |   
+            |   |   \---src
+            |   |       |   autoload.php
+            |   |       |   
+            |   |       \---Svg
+            |   |           |   DefaultStyle.php
+            |   |           |   Document.php
+            |   |           |   Style.php
+            |   |           |   
+            |   |           +---Gradient
+            |   |           |       Stop.php
+            |   |           |       
+            |   |           +---Surface
+            |   |           |       CPdf.php
+            |   |           |       SurfaceCpdf.php
+            |   |           |       SurfaceGmagick.php
+            |   |           |       SurfaceInterface.php
+            |   |           |       SurfacePDFLib.php
+            |   |           |       
+            |   |           \---Tag
+            |   |                   AbstractTag.php
+            |   |                   Anchor.php
+            |   |                   Circle.php
+            |   |                   ClipPath.php
+            |   |                   Ellipse.php
+            |   |                   Group.php
+            |   |                   Image.php
+            |   |                   Line.php
+            |   |                   LinearGradient.php
+            |   |                   Path.php
+            |   |                   Polygon.php
+            |   |                   Polyline.php
+            |   |                   RadialGradient.php
+            |   |                   Rect.php
+            |   |                   Shape.php
+            |   |                   Stop.php
+            |   |                   StyleTag.php
+            |   |                   Text.php
+            |   |                   UseTag.php
+            |   |                   
+            |   \---res
+            |           broken_image.png
+            |           broken_image.svg
+            |           html.css
+            |           
+            \---src
+                |   Autoloader.php
+                |   Canvas.php
+                |   CanvasFactory.php
+                |   Cellmap.php
+                |   Dompdf.php
+                |   Exception.php
+                |   FontMetrics.php
+                |   Frame.php
+                |   Helpers.php
+                |   JavascriptEmbedder.php
+                |   LineBox.php
+                |   Options.php
+                |   PhpEvaluator.php
+                |   Renderer.php
+                |   
+                +---Adapter
+                |       CPDF.php
+                |       GD.php
+                |       PDFLib.php
+                |       
+                +---Css
+                |       AttributeTranslator.php
+                |       Color.php
+                |       Style.php
+                |       Stylesheet.php
+                |       
+                +---Exception
+                |       ImageException.php
+                |       
+                +---Frame
+                |       Factory.php
+                |       FrameList.php
+                |       FrameListIterator.php
+                |       FrameTree.php
+                |       FrameTreeIterator.php
+                |       FrameTreeList.php
+                |       
+                +---FrameDecorator
+                |       AbstractFrameDecorator.php
+                |       Block.php
+                |       Image.php
+                |       Inline.php
+                |       ListBullet.php
+                |       ListBulletImage.php
+                |       NullFrameDecorator.php
+                |       Page.php
+                |       Table.php
+                |       TableCell.php
+                |       TableRow.php
+                |       TableRowGroup.php
+                |       Text.php
+                |       
+                +---FrameReflower
+                |       AbstractFrameReflower.php
+                |       Block.php
+                |       Image.php
+                |       Inline.php
+                |       ListBullet.php
+                |       NullFrameReflower.php
+                |       Page.php
+                |       Table.php
+                |       TableCell.php
+                |       TableRow.php
+                |       TableRowGroup.php
+                |       Text.php
+                |       
+                +---Image
+                |       Cache.php
+                |       
+                +---Positioner
+                |       Absolute.php
+                |       AbstractPositioner.php
+                |       Block.php
+                |       Fixed.php
+                |       Inline.php
+                |       ListBullet.php
+                |       NullPositioner.php
+                |       TableCell.php
+                |       TableRow.php
+                |       
+                \---Renderer
+                        AbstractRenderer.php
+                        Block.php
+                        Image.php
+                        Inline.php
+                        ListBullet.php
+                        TableCell.php
+                        TableRowGroup.php
+                        Text.php
+                        

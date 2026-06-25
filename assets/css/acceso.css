@@ -1,0 +1,106 @@
+/* assets/css/acceso.css */
+
+/* Grupo de campos de búsqueda */
+.search-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-group input {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: white;          /* Fondo blanco sólido */
+    color: #333;                /* Texto oscuro, visible */
+    font-size: 1rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.search-group input::placeholder {
+    color: #999;                /* Placeholder gris claro */
+}
+
+.search-group input:focus {
+    outline: none;
+    border-color: #007BFF;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+.search-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Resultados de búsqueda */
+.results {
+    margin-top: 20px;
+}
+
+.result-item {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.3s ease;
+}
+
+.result-item:hover {
+    background: #f8f9fa;
+}
+
+.result-item strong {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.result-item small {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* Botón pequeño para registrar acceso */
+.btn-small {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    border-radius: 6px;
+}
+
+/* Instrucciones */
+.instructions {
+    color: #6c757d;
+    font-size: 0.9rem;
+    margin-top: 30px;
+    line-height: 1.6;
+}
+
+.instructions strong {
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .search-group {
+        flex-direction: column;
+    }
+
+    .search-group input {
+        min-width: auto;
+    }
+
+    .result-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
